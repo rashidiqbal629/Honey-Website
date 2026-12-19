@@ -5,61 +5,56 @@
 <title>RK Pure Honey - Attock</title>
 <style>
 *{box-sizing:border-box}
-body{font-family:Arial;margin:0;background:#fff8e1;color:#333}
+body{font-family:Arial;margin:0;background:#f0f2f5;color:#333}
 header{background:#1a1a1a;padding:10px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
 .logo{display:flex;align-items:center;gap:10px}
-.logo img{width:45px;height:45px;border-radius:50%;object-fit:cover;border:2px solid #ffc107}
-.logo b{color:#ffc107;font-size:20px}
-header a{color:white;margin:0 8px;text-decoration:none;font-size:14px}
-.hero{background:#ffcc00;display:flex;align-items:center;justify-content:space-between;padding:0;overflow:hidden}
-.hero{background:url('images%20%281%29.jpg');background-size:cover;background-position:center;display:flex;align-items:center;justify-content:space-between;padding:0;overflow:hidden;min-height:380px}
-.hero-left h1{font-size:32px;margin:10px 0}
-.hero-right{display:none}
-.hero-left{padding:30px 20px;width:100%;background:rgba(255,204,0,0.85)}
-.badge{background:white;display:inline-block;padding:8px 15px;border-radius:20px;font-weight:bold;font-size:13px}
-.section{padding:20px 15px;max-width:650px;margin:auto}
-.card{background:white;padding:20px;border-radius:20px;box-shadow:0 5px 15px rgba(0,0,0,0.1);margin-bottom:18px;text-align:left}
+.logo img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #ffc107}
+.logo b{color:#ffc107;font-size:19px}
+header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
+.cover{position:relative;height:360px;background:url('images%20%281%29.jpg');background-size:cover;background-position:center}
+.cover-text{position:absolute;left:20px;bottom:20px;color:white;text-shadow:0 2px 8px rgba(0,0,0,0.9)}
+.cover-text h1{font-size:30px;margin:0}
+.cover-text p{margin:5px 0;font-size:15px}
+.cover-text span{background:rgba(0,0,0,0.6);padding:6px 12px;border-radius:20px;font-size:12px;font-weight:bold}
+.profile-row{background:white;padding:0 15px 15px;text-align:left;box-shadow:0 2px 5px rgba(0,0,0,0.1);margin-bottom:15px}
+.profile-row img{width:130px;height:130px;border-radius:50%;object-fit:cover;border:5px solid white;margin-top:-65px;box-shadow:0 2px 10px rgba(0,0,0,0.3)}
+.profile-row h2{margin:8px 0 2px;color:#111}
+.profile-row p{margin:0;color:#666;font-size:14px}
+.section{padding:0 12px 20px;max-width:700px;margin:auto}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 2px 5px rgba(0,0,0,0.1);margin-bottom:15px}
 .card h2{color:#b8860b;margin-top:0}
-.card img{width:100%;border-radius:15px;margin-top:10px}
-.profile-box{text-align:center}
-.profile-box img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:5px solid #ffcc00}
-.price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:15px;border-radius:12px;margin:10px 0;font-size:17px;font-weight:bold}
+.card img{width:100%;border-radius:10px;margin-top:10px}
+.price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:15px;border-radius:10px;margin:10px 0;font-weight:bold}
 .price-row span:last-child{color:#b8860b}
-.btn{background:#25D366;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:19px;font-weight:bold}
-.call{background:#111;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:17px;margin-top:10px}
-.hero-right img{width:100%;hight:auto;object-fit:contain}
-@media(max-width:600px){.hero{flex-direction:column}.hero-left,.hero-right{width:100%}.hero-right{height:auto}}
+.btn-whatsapp{background:#25D366;color:white;padding:16px;display:block;text-align:center;border-radius:10px;text-decoration:none;font-size:18px;font-weight:bold;margin-bottom:10px}
+.btn-call{background:#111;color:white;padding:16px;display:block;text-align:center;border-radius:10px;text-decoration:none;font-size:18px}
+footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
+@media(max-width:600px){.cover{height:260px}.cover-text h1{font-size:24px}}
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">
-<img src="images%20%282%29.jpg">
-<b>RK Pure Honey</b>
-</div>
+<div class="logo"><img src="images%20%282%29.jpg"><b>RK Pure Honey</b></div>
 <div><a href="#home">Home</a><a href="#about">About</a><a href="#prices">Prices</a><a href="#contact">Contact</a></div>
 </header>
 
-<div class="hero" id="home">
-<div class="hero-left">
-<div class="badge">✦ 100% PURE • 100% NATURAL ✦</div>
+<div class="cover" id="home">
+<div class="cover-text">
+<span>✦ 100% PURE • 100% NATURAL ✦</span>
 <h1>Attock Ka Khaalis Beri Honey</h1>
 <p>Seedha Makhi Ke Chhattay Se, Aap Ke Ghar Tak</p>
-<p>⭐⭐⭐⭐⭐ 13500+ Khush Customers</p>
+<p>⭐⭐⭐⭐⭐ 500+ Khush Customers</p>
 </div>
-<div class="hero-right">
-<img src="images%20%281%29.jpg">
 </div>
+
+<div class="profile-row">
+<img src="images%20%282%29.jpg">
+<h2>RK Pure Honey</h2>
+<p>100% Original Beri Honey - Attock, Pakistan</p>
 </div>
 
 <div class="section">
-<div class="card profile-box">
-<img src="images%20%282%29.jpg">
-<h2 style="text-align:center;color:#b8860b">RK Pure Honey</h2>
-<p style="text-align:center">100% Original Beri Honey - Attock</p>
-</div>
-
 <div class="card" id="about">
 <h2>🐝 About Us</h2>
 <p>RK Pure Honey Attock se 100% khaalis Beri Honey laata hai. Na cheeni, na milawat, na koi chemical.</p>
@@ -88,9 +83,10 @@ header a{color:white;margin:0 8px;text-decoration:none;font-size:14px}
 <p><b>WhatsApp / Call:</b> 0312 5851007</p>
 <p><b>Location:</b> Attock, Pakistan</p>
 <p><b>Timing:</b> Subah 9 - Raat 10</p>
-<a class="btn" href="https://wa.me/923125851007">💬 WhatsApp Par Order Karein</a>
-<a class="call" href="tel:03439796695">📞 Call Karein</a>
 </div>
+
+<a class="btn-whatsapp" href="https://wa.me/923125851007">💬 WhatsApp Par Order Karein</a>
+<a class="btn-call" href="tel:03439796695">📞 Call Karein</a>
 </div>
 
 <footer>© 2026 RK Pure Honey - Attock<br>Made with ❤️ in Pakistan</footer>
