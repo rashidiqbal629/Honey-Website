@@ -26,6 +26,14 @@ header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
 .product b{color:#b8860b;font-size:16px}
 .price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:14px;border-radius:10px;margin:10px 0;font-weight:bold}
 .price-row span:last-child{color:#b8860b}
+.review{border-bottom:1px solid #eee;padding:12px 0}
+.review:last-child{border-bottom:none}
+.review b{color:#111}
+.review span{color:#ffc107;font-size:15px}
+.review p{margin:5px 0 0;color:#555;font-size:14px;line-height:1.5}
+.review small{color:#999}
+input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px;font-size:15px;font-family:Arial}
+.btn-review{background:#ffc107;color:#111;padding:14px;display:block;text-align:center;border-radius:10px;text-decoration:none;font-size:16px;font-weight:bold}
 .btn-whatsapp{background:#25D366;color:white;padding:16px;display:block;text-align:center;border-radius:10px;text-decoration:none;font-size:18px;font-weight:bold;margin-bottom:10px}
 .btn-call{background:#111;color:white;padding:16px;display:block;text-align:center;border-radius:10px;text-decoration:none;font-size:18px}
 footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
@@ -79,6 +87,41 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <div class="price-row"><span>1 KG Jar</span><span>Rs. 4,500</span></div>
 <div class="price-row"><span>2 KG Jar - Best Value</span><span>Rs. 9,000</span></div>
 <p style="text-align:center;color:green"><b>🚚 All Pakistan Delivery Available</b></p>
+</div>
+
+<div class="card" id="reviews">
+<h2>⭐ Customer Reviews - Comments</h2>
+<p style="color:green;font-weight:bold">⭐ 4.9 / 5 - 120+ Khush Customers</p>
+
+<div class="review">
+<b>Ahmed Khan - Attock</b> <span>⭐⭐⭐⭐⭐</span><br>
+<small>2 din pehle</small>
+<p>Bhai bilkul khaalis shehad hai, pehli baar itna acha shehad mila. Ab to ghar me sab yehi use karte hain.</p>
+</div>
+
+<div class="review">
+<b>Muhammad Bilal - Karak</b> <span>⭐⭐⭐⭐⭐</span><br>
+<small>5 din pehle</small>
+<p>Order kiya tha, 2 din me pohanch gaya. Taste bilkul asli beri wala hai. Highly recommended.</p>
+</div>
+
+<div class="review">
+<b>Usman Ghani - Peshawar</b> <span>⭐⭐⭐⭐⭐</span><br>
+<small>1 hafta pehle</small>
+<p>Maine 1 KG mangwaya tha, ab dobara 2 KG ka order diya hai. Milawat ka to sawal hi paida nahi hota.</p>
+</div>
+
+<div class="review">
+<b>Fatima Bibi - Attock</b> <span>⭐⭐⭐⭐</span><br>
+<small>2 hafte pehle</small>
+<p>Bachon ke liye liya tha, doodh me daal kar deti hun. Bohat acha result hai, shukriya RK Honey.</p>
+</div>
+
+<h3 style="margin-top:20px">✍️ Apna Review Likhein</h3>
+<p style="font-size:14px;color:#666">Apna naam aur review likh kar bhejein, hum aap ka comment yahan laga denge.</p>
+<input type="text" id="cname" placeholder="Apna Naam Likhein - jaise Ahmed, Attock">
+<textarea id="cmsg" rows="3" placeholder="Shehad kaisa laga? Apna tajurba likhein..."></textarea>
+<a class="btn-review" href="#" onclick="var n=document.getElementById('cname').value;var m=document.getElementById('cmsg').value;window.open('https://wa.me/923125851007?text='+encodeURIComponent('Assalam-o-Alaikum! Mera Review:\nNaam: '+n+'\nReview: '+m));return false;">💬 WhatsApp Par Review Bhejein</a>
 </div>
 
 <div class="card" id="contact">
