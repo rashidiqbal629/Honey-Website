@@ -2,140 +2,85 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RK Pure Honey - Karak</title>
+<title>RK Pure Honey - Choti Makhi Ka Shehad</title>
 <style>
 *{box-sizing:border-box}
-body{font-family:Arial;margin:0;background:#f0f2f5;color:#333}
-header{background:#1a1a1a;padding:10px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-.logo{display:flex;align-items:center;gap:10px}
-.logo img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #ffc107}
-.logo b{color:#ffc107;font-size:19px}
+body{font-family:Arial;margin:0;background:#fff8e1;color:#333}
+header{background:#1a1a1a;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header b{color:#ffc107;font-size:20px}
 header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
-.cover img{width:100%;height:auto;display:block}
-.profile-row{background:white;padding:0 15px 15px;text-align:center;box-shadow:0 2px 5px rgba(0,0,0,0.1);margin-bottom:15px}
-.profile-row img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:5px solid white;margin-top:-55px;box-shadow:0 2px 10px rgba(0,0,0,0.3)}
-.profile-row h2{margin:8px 0 2px;color:#111}
-.profile-row p{margin:0;color:#666;font-size:14px}
-.section{padding:0 12px 20px;max-width:800px;margin:auto}
-.card{background:white;padding:18px;border-radius:12px;box-shadow:0 2px 5px rgba(0,0,0,0.1);margin-bottom:15px}
+.hero{background:linear-gradient(180deg,#ffcc00,#ff9900);padding:30px 15px 25px;border-radius:0 0 30px 30px;text-align:center}
+.hero h1{font-size:32px;margin:5px 0}
+.hero img{width:100%;max-width:550px;border-radius:20px;margin-top:15px;box-shadow:0 10px 25px rgba(0,0,0,0.3)}
+.badge{background:white;display:inline-block;padding:8px 15px;border-radius:20px;font-weight:bold;font-size:13px}
+.section{padding:20px 12px;max-width:700px;margin:auto}
+.card{background:white;padding:18px;border-radius:15px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin-bottom:15px}
 .card h2{color:#b8860b;margin-top:0}
-.product{display:flex;gap:15px;background:white;padding:15px;border-radius:12px;box-shadow:0 2px 5px rgba(0,0,0,0.1);margin-bottom:15px;align-items:center}
-.product img{width:140px;height:140px;object-fit:cover;border-radius:10px;flex-shrink:0}
-.product h3{margin:0 0 5px;color:#111}
+.product{display:flex;gap:12px;background:white;padding:12px;border-radius:15px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin-bottom:12px;align-items:center}
+.product img{width:120px;height:120px;object-fit:cover;border-radius:12px}
+.product h3{margin:0 0 5px}
 .product p{margin:0;color:#555;font-size:14px;line-height:1.5}
 .product b{color:#b8860b;font-size:16px}
+.btn-small{background:#25D366;color:white;padding:8px 15px;border-radius:20px;text-decoration:none;font-size:14px;font-weight:bold;display:inline-block;margin-top:8px}
 .price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:14px;border-radius:10px;margin:10px 0;font-weight:bold}
-.price-row span:last-child{color:#b8860b}
 .review{border-bottom:1px solid #eee;padding:12px 0}
 .review:last-child{border-bottom:none}
-.review b{color:#111}
-.review span{color:#ffc107;font-size:15px}
-.review p{margin:5px 0 0;color:#555;font-size:14px;line-height:1.5}
-.review small{color:#999}
 input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px;font-size:15px;font-family:Arial}
-.btn-review{background:#ffc107;color:#111;padding:14px;display:block;text-align:center;border-radius:10px;text-decoration:none;font-size:16px;font-weight:bold}
-.btn-whatsapp{background:#25D366;color:white;padding:16px;display:block;text-align:center;border-radius:10px;text-decoration:none;font-size:18px;font-weight:bold;margin-bottom:10px}
-.btn-call{background:#111;color:white;padding:16px;display:block;text-align:center;border-radius:10px;text-decoration:none;font-size:18px}
+.btn-review{background:#ffc107;color:#111;padding:14px;display:block;text-align:center;border-radius:10px;text-decoration:none;font-weight:bold}
+.btn-whatsapp{background:#25D366;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:18px;font-weight:bold;margin-bottom:10px}
+.btn-call{background:#111;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:17px}
 footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
-@media(max-width:600px){.product img{width:110px;height:110px}}
 </style>
 </head>
 <body>
 
-<header>
-<div class="logo"><img src="images%20%282%29.jpg"><b>RK Pure Honey</b></div>
-<div><a href="#home">Home</a><a href="#about">About</a><a href="#prices">Prices</a><a href="#contact">Contact</a></div>
-</header>
+<header><b>🍯 RK Pure Honey</b><div><a href="#home">Home</a><a href="#prices">Prices</a><a href="#contact">Contact</a></div></header>
 
-<div class="cover"><img src="timeline.jpeg"></div>
-
-<div class="profile-row">
-<img src="images%20%282%29.jpg">
-<h2>RK Pure Honey</h2>
-<p>100% Original Beri Honey - Karak, Pakistan</p>
-<p style="color:green;font-weight:bold;margin-top:5px">✔ 100% Guarantee - Milawat Hui To Paise Wapis</p>
+<div class="hero" id="home">
+<div class="badge">✦ 100% PURE • CHOTI MAKHI KA SHEHAD ✦</div>
+<h1>Choti Makhi Ka<br>Khaalis Shehad</h1>
+<p>Seedha Makhi Ke Chhattay Se, Aap Ke Ghar Tak</p>
+<img src="9000.jpeg">
+<p>⭐⭐⭐⭐⭐ 500+ Khush Customers</p>
 </div>
 
 <div class="section">
-<div class="card" id="about">
-<h2>🐝 About Us</h2>
-<p>RK Pure Honey Karak se 100% khaalis Beri Honey laata hai. Na cheeni, na milawat, na koi chemical.</p>
-<p><b>✔</b> Khaalis Beri Ka Shehad<br><b>✔</b> Natural & Fresh<br><b>✔</b> Sehat Ke Liye Behtareen<br><b>✔</b> Pure Pakistan Delivery</p>
-</div>
+<div class="card"><h2>🐝 About Us</h2><p>RK Pure Honey 100% khaalis Choti Makhi ka shehad laata hai. Na cheeni, na milawat, na chemical.</p><p>✔ Khaalis Choti Makhi Ka Shehad<br>✔ Natural & Fresh<br>✔ Sehat Ke Liye Behtareen<br>✔ All Pakistan Delivery</p></div>
 
 <h2 style="color:#b8860b">🍯 Hamari Products</h2>
 
-<div class="product">
-<img src="images%20%283%29.jpg">
-<div><h3>Khaalis Chhatta Honey</h3><p>Seedha chhattay se nikla hua khaalis shehad. Roz subah 1 chamach, sehat ka khazana.</p><p><b>250g - Rs. 1,150</b></p></div>
-</div>
+<div class="product"><img src="600.jpeg"><div><h3>Choti Makhi Ka Shehad</h3><p>Chota pack, try karne ke liye best.</p><p><b>125 Gram - Rs 600</b></p><a class="btn-small" href="https://wa.me/923125851007?text=Assalam-o-Alaikum! Mujhe 125 Gram Shehad - Rs 600 wala order karna hai">Order Now</a></div></div>
 
-<div class="product">
-<img src="images%20%284%29.jpg">
-<div><h3>Beri Ka Shehad</h3><p>Karak ka mashhoor Beri ka shehad. Garam doodh me daal kar peeyen, taqat hi taqat.</p><p><b>500g - Rs. 2,250</b></p></div>
-</div>
+<div class="product"><img src="1150.jpeg"><div><h3>Choti Makhi Ka Shehad</h3><p>Rozana istemal ke liye perfect size.</p><p><b>250 Gram - Rs 1150</b></p><a class="btn-small" href="https://wa.me/923125851007?text=Assalam-o-Alaikum! Mujhe 250 Gram Shehad - Rs 1150 wala order karna hai">Order Now</a></div></div>
 
-<div class="product">
-<img src="images.jpg">
-<div><h3>Fresh Honey Jar</h3><p>100% pure, koi milawat nahi. Bachon aur baron sab ke liye behtareen.</p><p><b>1 KG - Rs. 4,500</b></p></div>
-</div>
+<div class="product"><img src="2250.jpeg"><div><h3>Choti Makhi Ka Shehad</h3><p>Poore mahine ke liye kafi.</p><p><b>500 Gram - Rs 2250</b></p><a class="btn-small" href="https://wa.me/923125851007?text=Assalam-o-Alaikum! Mujhe 500 Gram Shehad - Rs 2250 wala order karna hai">Order Now</a></div></div>
 
-<div class="card" id="prices">
-<h2>🍯 Honey Prices - Alag Alag</h2>
-<div class="price-row"><span>250g Jar</span><span>Rs. 1,150</span></div>
-<div class="price-row"><span>500g Jar</span><span>Rs. 2,250</span></div>
-<div class="price-row"><span>1 KG Jar</span><span>Rs. 4,500</span></div>
-<div class="price-row"><span>2 KG Jar - Best Value</span><span>Rs. 9,000</span></div>
-<p style="text-align:center;color:green"><b>🚚 All Pakistan Delivery Available</b></p>
-</div>
+<div class="product"><img src="4500.jpeg"><div><h3>Choti Makhi Ka Shehad</h3><p>Family pack, sab se zyada bikne wala.</p><p><b>1 KG - Rs 4500</b></p><a class="btn-small" href="https://wa.me/923125851007?text=Assalam-o-Alaikum! Mujhe 1 KG Shehad - Rs 4500 wala order karna hai">Order Now</a></div></div>
 
-<div class="card" id="reviews">
-<h2>⭐ Customer Reviews - Comments</h2>
-<p style="color:green;font-weight:bold">⭐ 4.9 / 5 - 120+ Khush Customers</p>
+<div class="product"><img src="9000.jpeg"><div><h3>Choti Makhi Ka Shehad - Combo</h3><p>2 Bottles, 2 KG - Ek hi pack me, Best Value!</p><p><b>2 KG - Rs 9000 Only</b></p><a class="btn-small" href="https://wa.me/923125851007?text=Assalam-o-Alaikum! Mujhe 2 KG Combo Pack - Rs 9000 wala order karna hai">Order Now</a></div></div>
 
-<div class="review">
-<b>Ahmed Khan - Attock</b> <span>⭐⭐⭐⭐⭐</span><br>
-<small>2 din pehle</small>
-<p>Bhai bilkul khaalis shehad hai, pehli baar itna acha shehad mila. Ab to ghar me sab yehi use karte hain.</p>
-</div>
+<div class="card" id="prices"><h2>🍯 Honey Prices</h2>
+<div class="price-row"><span>125 Gram</span><span>Rs 600</span></div>
+<div class="price-row"><span>250 Gram</span><span>Rs 1150</span></div>
+<div class="price-row"><span>500 Gram</span><span>Rs 2250</span></div>
+<div class="price-row"><span>1 KG</span><span>Rs 4500</span></div>
+<div class="price-row"><span>2 KG Combo - 2 Bottles</span><span>Rs 9000</span></div>
+<p style="text-align:center;color:green"><b>🚚 All Pakistan Delivery Available</b></p></div>
 
-<div class="review">
-<b>Muhammad Bilal - Karak</b> <span>⭐⭐⭐⭐⭐</span><br>
-<small>5 din pehle</small>
-<p>Order kiya tha, 2 din me pohanch gaya. Taste bilkul asli beri wala hai. Highly recommended.</p>
-</div>
+<div class="card"><h2>⭐ Customer Reviews</h2><p style="color:green;font-weight:bold">⭐ 4.9 / 5 - 120+ Khush Customers</p>
+<div class="review"><b>Ahmed Khan - Attock</b> ⭐⭐⭐⭐⭐<p>Bhai bilkul khaalis shehad hai, pehli baar itna acha shehad mila.</p></div>
+<div class="review"><b>Muhammad Bilal - Karak</b> ⭐⭐⭐⭐⭐<p>Order kiya tha, 2 din me pohanch gaya. Taste bilkul asli wala hai.</p></div>
+<div class="review"><b>Usman Ghani - Peshawar</b> ⭐⭐⭐⭐⭐<p>Maine 1 KG mangwaya tha, ab dobara 2 KG ka order diya hai.</p></div>
+<h3>✍️ Apna Review Likhein</h3>
+<input type="text" id="cname" placeholder="Apna Naam Likhein">
+<textarea id="cmsg" rows="3" placeholder="Shehad kaisa laga?"></textarea>
+<a class="btn-review" href="#" onclick="var n=document.getElementById('cname').value;var m=document.getElementById('cmsg').value;window.open('https://wa.me/923125851007?text='+encodeURIComponent('Assalam-o-Alaikum! Mera Review:\nNaam: '+n+'\nReview: '+m));return false;">💬 WhatsApp Par Review Bhejein</a></div>
 
-<div class="review">
-<b>Usman Ghani - Peshawar</b> <span>⭐⭐⭐⭐⭐</span><br>
-<small>1 hafta pehle</small>
-<p>Maine 1 KG mangwaya tha, ab dobara 2 KG ka order diya hai. Milawat ka to sawal hi paida nahi hota.</p>
-</div>
-
-<div class="review">
-<b>Fatima Bibi - Attock</b> <span>⭐⭐⭐⭐</span><br>
-<small>2 hafte pehle</small>
-<p>Bachon ke liye liya tha, doodh me daal kar deti hun. Bohat acha result hai, shukriya RK Honey.</p>
-</div>
-
-<h3 style="margin-top:20px">✍️ Apna Review Likhein</h3>
-<p style="font-size:14px;color:#666">Apna naam aur review likh kar bhejein, hum aap ka comment yahan laga denge.</p>
-<input type="text" id="cname" placeholder="Apna Naam Likhein - jaise Ahmed, Attock">
-<textarea id="cmsg" rows="3" placeholder="Shehad kaisa laga? Apna tajurba likhein..."></textarea>
-<a class="btn-review" href="#" onclick="var n=document.getElementById('cname').value;var m=document.getElementById('cmsg').value;window.open('https://wa.me/923125851007?text='+encodeURIComponent('Assalam-o-Alaikum! Mera Review:\nNaam: '+n+'\nReview: '+m));return false;">💬 WhatsApp Par Review Bhejein</a>
-</div>
-
-<div class="card" id="contact">
-<h2>📞 Contact Us</h2>
-<p><b>WhatsApp :</b> 0312 5851007</p>
-<p><b>Location:</b> Attock, Pakistan</p>
-<p><b>Timing:</b> Subah 9 - Raat 10</p>
-</div>
-
+<div class="card" id="contact"><h2>📞 Contact Us</h2><p><b>WhatsApp / Call:</b> 0312 5851007</p><p><b>Location:</b> Attock, Pakistan</p><p><b>Timing:</b> Subah 9 - Raat 10</p></div>
 <a class="btn-whatsapp" href="https://wa.me/923125851007">💬 WhatsApp Par Order Karein</a>
-<a class="btn-call" href="tel:03439796695">📞 Call Karein</a>
+<a class="btn-call" href="tel:03125851007">📞 Call Karein</a>
 </div>
 
-<footer>© 2026 RK Pure Honey - Karak<br>Made with ❤️ in Pakistan</footer>
-
+<footer>© 2026 RK Pure Honey - Attock<br>Made with ❤️ in Pakistan</footer>
 </body>
 </html>
