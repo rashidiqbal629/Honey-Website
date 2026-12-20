@@ -12,7 +12,7 @@ header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
 .hero{background:linear-gradient(180deg,#ffcc00,#ff9900);padding:30px 0 0;text-align:center}
 .hero h1{font-size:32px;margin:5px 0;padding:0 15px}
 .hero p{padding:0 15px}
-.hero video{width:100%;max-width:100%;display:block;margin:20px 0 0}
+.hero img{width:100%;max-width:100%;display:block;border-radius:0;margin:20px 0 0;box-shadow:none}
 .hero-stars{background:#ff9900;padding:12px 15px;font-weight:bold}
 .badge{background:white;display:inline-block;padding:8px 15px;border-radius:20px;font-weight:bold;font-size:13px}
 .section{padding:20px 12px;max-width:700px;margin:auto}
@@ -32,6 +32,10 @@ input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;
 .btn-whatsapp{background:#25D366;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:18px;font-weight:bold;margin-bottom:10px}
 .btn-call{background:#111;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:17px}
 footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
+.corner-video{position:fixed;right:10px;bottom:10px;width:140px;z-index:999;background:#000;border-radius:12px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,0.4);border:2px solid #ffc107}
+.corner-video video{width:100%;display:block}
+.corner-video span{position:absolute;top:2px;right:6px;color:white;font-size:18px;cursor:pointer;background:rgba(0,0,0,0.6);padding:0 6px;border-radius:50%;z-index:2}
+.corner-video p{margin:0;background:#ffc107;color:#111;font-size:11px;font-weight:bold;text-align:center;padding:3px}
 </style>
 </head>
 <body>
@@ -42,7 +46,7 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <div class="badge">✦ 100% PURE • CHOTI MAKHI KA SHEHAD ✦</div>
 <h1>Choti Makhi Ka<br>Khaalis Shehad</h1>
 <p>Seedha Makhi Ke Chhattay Se, Aap Ke Ghar Tak</p>
-<video src="111.mp4" autoplay muted loop playsinline controls></video>
+<img src="timeline.jpeg">
 <div class="hero-stars">⭐⭐⭐⭐⭐ 2000+ Khush Customers</div>
 </div>
 
@@ -82,6 +86,12 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <div class="card" id="contact"><h2>📞 Contact Us</h2><p><b>WhatsApp / Call:</b> 0312 5851007</p><p><b>Location:</b> Attock, Pakistan</p><p><b>Timing:</b> Subah 9 - Raat 10</p></div>
 <a class="btn-whatsapp" href="https://wa.me/923125851007">💬 WhatsApp Par Order Karein</a>
 <a class="btn-call" href="tel:03125851007">📞 Call Karein</a>
+</div>
+
+<div class="corner-video" id="cornerVideo">
+<span onclick="document.getElementById('cornerVideo').style.display='none'">×</span>
+<video src="111.mp4" autoplay muted loop playsinline></video>
+<p>🍯 Khaalis Shehad</p>
 </div>
 
 <footer>© 2026 RK Pure Honey - Attock<br>Made with ❤️ in Pakistan</footer>
