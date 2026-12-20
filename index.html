@@ -32,10 +32,11 @@ input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;
 .btn-whatsapp{background:#25D366;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:18px;font-weight:bold;margin-bottom:10px}
 .btn-call{background:#111;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:17px}
 footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
-.corner-video{position:fixed;right:10px;bottom:10px;width:140px;z-index:999;background:#000;border-radius:12px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,0.4);border:2px solid #ffc107}
-.corner-video video{width:100%;display:block}
-.corner-video span{position:absolute;top:2px;right:6px;color:white;font-size:18px;cursor:pointer;background:rgba(0,0,0,0.6);padding:0 6px;border-radius:50%;z-index:2}
-.corner-video p{margin:0;background:#ffc107;color:#111;font-size:11px;font-weight:bold;text-align:center;padding:3px}
+/* PERMANENT VIDEO DOCK - RIGHT SIDE */
+.video-dock{position:fixed;right:18px;bottom:80px;width:155px;z-index:999;background:#111;border-radius:14px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.45);border:2px solid #ffc107;padding:5px}
+.video-dock h4{margin:0 0 5px;background:#ffc107;color:#111;font-size:12px;text-align:center;padding:5px;border-radius:8px}
+.video-dock video{width:100%;display:block;border-radius:10px;margin-bottom:5px}
+.video-dock p{margin:0;background:#ffc107;color:#111;font-size:11px;font-weight:bold;text-align:center;padding:4px;border-radius:0 0 8px 8px}
 </style>
 </head>
 <body>
@@ -88,10 +89,14 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <a class="btn-call" href="tel:03125851007">📞 Call Karein</a>
 </div>
 
-<div class="corner-video" id="cornerVideo">
-<span onclick="document.getElementById('cornerVideo').style.display='none'">×</span>
+<!-- PERMANENT VIDEO DOCK - KOI DELETE NAHI KAR SAKTA -->
+<div class="video-dock">
+<h4>🍯 LIVE - Khaalis Shehad</h4>
 <video src="111.mp4" autoplay muted loop playsinline></video>
-<p>🍯 Khaalis Shehad</p>
+<!-- NAYI VIDEO YAHAN ADD KARNI HAI, IS LINE KE NEECHE COPY KAR KE -->
+<!-- <video src="222.mp4" autoplay muted loop playsinline></video> -->
+<!-- <video src="333.mp4" autoplay muted loop playsinline></video> -->
+<p>100% Original</p>
 </div>
 
 <footer>© 2026 RK Pure Honey - Attock<br>Made with ❤️ in Pakistan</footer>
