@@ -10,12 +10,13 @@ body{font-family:Arial;margin:0;background:#fff8e1;color:#333}
 header{background:#1a1a1a;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
 header b{color:#ffc107;font-size:20px}
 header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
-.hero{background:linear-gradient(180deg,#ffcc00,#ff9900);padding:30px 0 0;text-align:center}
-.hero h1{font-size:32px;margin:5px 0;padding:0 15px}
-.hero p{padding:0 15px}
-.hero img{width:100%;max-width:100%;display:block;border-radius:0;margin:20px 0 0;box-shadow:none}
+.hero{padding:0;text-align:center;background:white}
+.hero img{width:100%;max-width:100%;display:block;margin:0}
+.hero-text{background:white;padding:25px 15px;text-align:center}
+.hero-text h1{font-size:32px;margin:10px 0;padding:0 15px;color:#111}
+.hero-text p{padding:0 15px;color:#555}
 .hero-stars{background:#ff9900;padding:12px 15px;font-weight:bold}
-.badge{background:white;display:inline-block;padding:8px 15px;border-radius:20px;font-weight:bold;font-size:13px}
+.badge{background:#fff3b0;display:inline-block;padding:8px 15px;border-radius:20px;font-weight:bold;font-size:13px;border:1px solid #ffc107}
 .section{padding:20px 12px;max-width:700px;margin:auto}
 .card{background:white;padding:18px;border-radius:15px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin-bottom:15px}
 .card h2{color:#b8860b;margin-top:0}
@@ -39,7 +40,7 @@ input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;
 .btn-whatsapp{background:#25D366;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:18px;font-weight:bold;margin-bottom:10px}
 .btn-call{background:#111;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:17px}
 footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
-.video-dock{position:fixed;right:18px;bottom:80px;width:155px;z-index:999;background:#111;border-radius:14px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.45);border:2px solid #ffc107;padding:5px}
+.video-dock{position:fixed;right:18px;bottom:95px;width:155px;z-index:999;background:#111;border-radius:14px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.45);border:2px solid #ffc107;padding:5px}
 .video-dock video{width:100%;display:block;border-radius:10px;margin-bottom:5px}
 .video-dock p{margin:0;background:#ffc107;color:#111;font-size:11px;font-weight:bold;text-align:center;padding:4px;border-radius:0 0 8px 8px}
 </style>
@@ -49,12 +50,15 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <header><b>🍯 RK Pure Honey</b><div><a href="#home">Home</a><a href="#prices">Prices</a><a href="about.html">About Us</a><a href="#contact">Contact</a></div></header>
 
 <div class="hero" id="home">
+<img src="timeline.jpeg">
+</div>
+
+<div class="hero-text">
 <div class="badge">✦ 100% PURE • CHOTI MAKHI BERI KA SHEHAD ✦</div>
 <h1>Choti Makhi Beri Ka<br>Khaalis Shehad</h1>
 <p>Seedha Makhi Ke Chhattay Se, Aap Ke Ghar Tak</p>
-<img src="timeline.jpeg">
-<div class="hero-stars">⭐⭐⭐⭐⭐ 2000+ Khush Customers</div>
 </div>
+<div class="hero-stars" style="text-align:center">⭐⭐⭐⭐⭐ 2000+ Khush Customers</div>
 
 <div class="section">
 <div class="card"><h2>🐝 About Us</h2><p>RK Pure Honey 100% khaalis Choti Makhi Beri Ka Shehad laata hai. Na cheeni, na milawat, na chemical.</p><p>✔ Khaalis Choti Makhi Beri Ka Shehad<br>✔ Natural & Fresh<br>✔ Sehat Ke Liye Behtareen<br>✔ All Pakistan Delivery<br>✔ <b>Payment on Delivery Available</b></p><p><a href="about.html" style="color:#b8860b;font-weight:bold">Poori Tafseel Parhein →</a></p></div>
@@ -101,9 +105,16 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <textarea id="cmsg" rows="3" placeholder="Shehad kaisa laga?"></textarea>
 <a class="btn-review" href="#" onclick="var n=document.getElementById('cname').value;var m=document.getElementById('cmsg').value;window.open('https://wa.me/923125851007?text='+encodeURIComponent('Assalam-o-Alaikum! Mera Review:\nNaam: '+n+'\nReview: '+m));return false;">💬 WhatsApp Par Review Bhejein</a></div>
 
-<div class="card" id="contact"><h2>📞 Contact Us</h2><p><b>WhatsApp / Call:</b> 0312 5851007</p><p><b>Location:</b> Attock, Pakistan</p><p><b>Timing:</b> Subah 9 - Raat 10</p><p><b>Payment:</b> Payment on Delivery</p></div>
+<div class="card" id="contact"><h2>📞 Contact Us</h2>
+<p><b>📱 WhatsApp:</b> 0312-5851007</p>
+<p><b>📞 Call:</b> 0343-9796695</p>
+<p><b>📧 Gmail:</b> rashidiqbal629@gmail.com</p>
+<p><b>📍 Location:</b> Attock, Punjab, Pakistan</p>
+<p><b>⏰ Timing:</b> Subah 9 - Raat 10</p>
+<p><b>Payment:</b> Payment on Delivery</p>
+</div>
 <a class="btn-whatsapp" href="https://wa.me/923125851007">💬 WhatsApp Par Order Karein - Payment on Delivery</a>
-<a class="btn-call" href="tel:03439796695">📞 Call Karein</a>
+<a class="btn-call" href="tel:03439796695">📞 Call Karein - 0343-9796695</a>
 </div>
 
 <div class="video-dock">
@@ -114,30 +125,5 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <a href="https://wa.me/923125851007?text=Assalam-o-Alaikum%20Bhai!%20Mujhe%20RK%20Pure%20Honey%20chahiye" target="_blank" style="position:fixed; bottom:20px; right:20px; background:#25D366; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; z-index:999; box-shadow:0 4px 10px rgba(0,0,0,0.3);">
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" style="width:35px; height:35px;">
 </a>
-<!-- Contact Us Section -->
-<div id="contact" style="background:#fff7e6; padding:30px 20px; text-align:center; margin-top:30px; border-radius:15px;">
-<h2 style="color:#8B4513;">📞 Contact Us</h2>
-<p style="font-size:17px;">Koi bhi sawal ho ya order karna ho, hum se rabta karein</p>
-
-<p style="font-size:18px;"><b>📱 Mobile / WhatsApp:</b><br>0312-5851007</p>
-
-<p style="font-size:18px; display:flex; align-items:center; justify-content:center; gap:8px;">
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" style="width:25px; height:25px;">
-<b>Gmail:</b> rashidiqbal629@gmail.com
-</p>
-
-<p style="font-size:18px;"><b>📍 Address:</b><br>Attock, Punjab, Pakistan</p>
-
-<p style="font-size:18px;"><b>⏰ Timing:</b><br>Subah 9 baje se Raat 10 baje tak</p>
-
-<br>
-<a href="https://wa.me/923125851007?text=Assalam-o-Alaikum%20Bhai!%20Mujhe%20Honey%20ke%20bare%20me%20poochna%20hai" target="_blank" style="background:#25D366; color:white; padding:12px 25px; border-radius:25px; text-decoration:none; font-size:18px; font-weight:bold;">WhatsApp Pe Rabta Karein</a>
-
-<br><br>
-<a href="tel:03125851007" style="background:#8B4513; color:white; padding:12px 25px; border-radius:25px; text-decoration:none; font-size:18px; font-weight:bold;">📞 Call Karein</a>
-
-<br><br>
-<a href="mailto:rashidiqbal629@gmail.com" style="background:#EA4335; color:white; padding:12px 25px; border-radius:25px; text-decoration:none; font-size:18px; font-weight:bold;">📧 Email Karein</a>
-</div>
 </body>
 </html>
