@@ -34,20 +34,21 @@ header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
 .shop-card .s-btn-green{background:#25D366;color:white;border-color:#25D366;margin-top:8px}
 @media(max-width:650px){.shop-grid{grid-template-columns:repeat(2,1fr)} .shop-card:last-child{grid-column:span 2} .shop-card img{height:200px}}
 .price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:12px 10px;border-radius:10px;margin:8px 0;font-weight:bold;font-size:13px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:15px;align-items:start}
+/* Gallery + Right Side - About / Prices / Contact Ek Hi Line Me */
+.gallery-layout{display:grid;grid-template-columns:2fr 1fr;gap:14px;align-items:start;margin-bottom:15px}
+.gallery-left{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .gallery-item{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.1)}
 .gallery-item img{width:100%;height:360px;object-fit:contain;display:block;background:#fff}
 .gallery-item div{padding:10px}
 .gallery-item h4{margin:0 0 4px;font-size:14px;color:#b8860b}
 .gallery-item p{margin:0;font-size:12px;color:#555;line-height:1.4}
-/* About Us + Honey Prices - Right Side Setting */
-.gallery-about{grid-column:3;grid-row:1 / span 2;background:white;border-radius:15px;padding:20px;box-shadow:0 3px 10px rgba(0,0,0,0.1);border:1px solid #ffe082}
-.gallery-about h2{color:#b8860b;margin:0 0 10px;font-size:20px}
-.gallery-about p{font-size:14px;line-height:1.7;color:#333;margin:8px 0}
-.gallery-prices{grid-column:3;grid-row:3;background:white;border-radius:15px;padding:16px;box-shadow:0 3px 10px rgba(0,0,0,0.1);border:1px solid #ffe082}
-.gallery-prices h2{color:#b8860b;margin:0 0 10px;font-size:18px}
-.gallery-prices .price-row{font-size:13px}
-@media(max-width:650px){.gallery{grid-template-columns:repeat(2,1fr)} .gallery-item img{height:220px} .gallery-about{grid-column:span 2;grid-row:auto} .gallery-prices{grid-column:span 2;grid-row:auto}}
+.gallery-right{display:flex;flex-direction:column;gap:14px}
+.side-box{background:white;border-radius:15px;padding:18px;box-shadow:0 3px 10px rgba(0,0,0,0.1);border:1px solid #ffe082}
+.side-box h2{color:#b8860b;margin:0 0 10px;font-size:19px}
+.side-box p{font-size:13.5px;line-height:1.7;color:#333;margin:7px 0}
+.side-btn-small{background:#25D366;color:white;padding:11px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:13.5px;font-weight:bold}
+.side-btn-call{background:#111;color:white;padding:11px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:13.5px;margin-top:8px}
+@media(max-width:650px){.gallery-layout{grid-template-columns:1fr} .gallery-left{grid-template-columns:1fr 1fr} .gallery-item img{height:220px}}
 .review{border-bottom:1px solid #eee;padding:12px 0}
 .review:last-child{border-bottom:none}
 input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px;font-size:15px;font-family:Arial}
@@ -90,22 +91,37 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <h2 style="color:#b8860b">📸 Hamara Shehad - Gallery</h2>
 <p style="margin-top:-10px;color:#555;font-size:14px">Chhattay se lekar bottle tak, sab kuch khaalis aur natural.</p>
 
-<div class="gallery">
+<div class="gallery-layout">
+<div class="gallery-left">
 <div class="gallery-item"><img src="images (1).jpg"><div><h4>🐝 Khaalis Chhatta</h4><p>Seedha Beri ke darakht se utara hua khaalis chhatta.</p></div></div>
 <div class="gallery-item"><img src="images (2).jpg"><div><h4>🍯 Fresh Shehad</h4><p>Taaza nikala hua shehad, bina kisi milawat ke.</p></div></div>
-<div class="gallery-about"><h2>🐝 About Us</h2><p>RK Pure Honey 100% khaalis Choti Makhi Beri Ka Shehad laata hai. Na cheeni, na milawat, na chemical.</p><p>✔ Khaalis Choti Makhi Beri Ka Shehad<br>✔ Natural & Fresh<br>✔ Sehat Ke Liye Behtareen<br>✔ All Pakistan Delivery<br>✔ <b>Payment on Delivery Available</b></p><p><a href="about.html" style="color:#b8860b;font-weight:bold">Poori Tafseel Parhein →</a></p></div>
 <div class="gallery-item"><img src="images (4).jpg"><div><h4>🏺 Packing</h4><p>Saaf suthri packing, har bottle me 100% khaalis shehad.</p></div></div>
 <div class="gallery-item"><img src="images.jpg"><div><h4>📦 Delivery Ke Liye Tayyar</h4><p>Order ke baad foran packing, puray Pakistan me delivery.</p></div></div>
 <div class="gallery-item"><img src="images (3).jpg"><div><h4>🌿 Beri Ka Shehad</h4><p>Choti Makhi Beri ka asli shehad, gaadha aur meetha.</p></div></div>
 <div class="gallery-item"><img src="timeline.jpeg"><div><h4>❤️ Khush Customers</h4><p>2000+ khush customers jo dobara order karte hain.</p></div></div>
-<!-- HONEY PRICES - ABOUT US KE NEECHE -->
-<div class="gallery-prices" id="prices"><h2>🍯 Honey Prices</h2>
+</div>
+
+<div class="gallery-right">
+<div class="side-box"><h2>🐝 About Us</h2><p>RK Pure Honey 100% khaalis Choti Makhi Beri Ka Shehad laata hai. Na cheeni, na milawat, na chemical.</p><p>✔ Khaalis Choti Makhi Beri Ka Shehad<br>✔ Natural & Fresh<br>✔ Sehat Ke Liye Behtareen<br>✔ All Pakistan Delivery<br>✔ <b>Payment on Delivery Available</b></p><p><a href="about.html" style="color:#b8860b;font-weight:bold">Poori Tafseel Parhein →</a></p></div>
+
+<div class="side-box" id="prices"><h2>🍯 Honey Prices</h2>
 <div class="price-row"><span>125 Gram</span><span>Rs 600</span></div>
 <div class="price-row"><span>250 Gram</span><span>Rs 1150</span></div>
 <div class="price-row"><span>500 Gram</span><span>Rs 2250</span></div>
 <div class="price-row"><span>1 KG</span><span>Rs 4500</span></div>
-<div class="price-row"><span>2 KG Combo - 2 Bottles</span><span>Rs 9000</span></div>
-<p style="text-align:center;color:green;font-size:13px"><b>🚚 All Pakistan Delivery Available<br>💵 Payment on Delivery</b></p></div>
+<div class="price-row"><span>2 KG Combo</span><span>Rs 9000</span></div>
+<p style="text-align:center;color:green;font-size:13px"><b>🚚 All Pakistan Delivery<br>💵 Payment on Delivery</b></p></div>
+
+<div class="side-box" id="contact"><h2>📞 Contact Us</h2>
+<p><b>📱 WhatsApp:</b> 0312-5851007</p>
+<p><b>📞 Call:</b> 0343-9796695</p>
+<p><b>📧 Gmail:</b> rashidiqbal629@gmail.com</p>
+<p><b>📍 Location:</b> Attock, Punjab, Pakistan</p>
+<p><b>⏰ Timing:</b> Subah 9 - Raat 10</p>
+<p><b>Payment:</b> Payment on Delivery</p>
+<a class="side-btn-small" href="https://wa.me/923125851007">💬 WhatsApp Par Order Karein</a>
+<a class="side-btn-call" href="tel:03439796695">📞 Call Karein</a></div>
+</div>
 </div>
 
 <div class="card"><h2>⭐ Customer Reviews</h2><p style="color:green;font-weight:bold">⭐ 4.9 / 5 - 120+ Khush Customers</p>
@@ -117,17 +133,6 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <input type="text" id="cname" placeholder="Apna Naam Likhein">
 <textarea id="cmsg" rows="3" placeholder="Shehad kaisa laga?"></textarea>
 <a class="btn-review" href="#" onclick="var n=document.getElementById('cname').value;var m=document.getElementById('cmsg').value;window.open('https://wa.me/923125851007?text='+encodeURIComponent('Assalam-o-Alaikum! Mera Review:\nNaam: '+n+'\nReview: '+m));return false;">💬 WhatsApp Par Review Bhejein</a></div>
-
-<div class="card" id="contact"><h2>📞 Contact Us</h2>
-<p><b>📱 WhatsApp:</b> 0312-5851007</p>
-<p><b>📞 Call:</b> 0343-9796695</p>
-<p><b>📧 Gmail:</b> rashidiqbal629@gmail.com</p>
-<p><b>📍 Location:</b> Attock, Punjab, Pakistan</p>
-<p><b>⏰ Timing:</b> Subah 9 - Raat 10</p>
-<p><b>Payment:</b> Payment on Delivery</p>
-</div>
-<a class="btn-whatsapp" href="https://wa.me/923125851007">💬 WhatsApp Par Order Karein - Payment on Delivery</a>
-<a class="btn-call" href="tel:03439796695">📞 Call Karein - 0343-9796695</a>
 
 </div>
 
