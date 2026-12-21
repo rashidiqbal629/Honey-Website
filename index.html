@@ -22,17 +22,23 @@ header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
 .section{padding:20px 12px;max-width:100%;margin:auto}
 .card{background:white;padding:18px;border-radius:15px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin-bottom:15px}
 .card h2{color:#b8860b;margin-top:0}
-/* About Us - Page ke Neeche Right Side */
 .about-wrap{display:flex;justify-content:flex-end}
 .about-box{width:48%;min-width:280px;background:white;padding:16px;border-radius:15px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin-bottom:15px;border:1px solid #ffe082}
 .about-box h2{color:#b8860b;margin-top:0;font-size:18px}
 .about-box p{font-size:14px;line-height:1.6;color:#333}
-.product{display:flex;gap:12px;background:white;padding:12px;border-radius:15px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin-bottom:12px;align-items:center}
-.product img{width:120px;height:120px;object-fit:cover;border-radius:12px}
-.product h3{margin:0 0 5px}
-.product p{margin:0;color:#555;font-size:14px;line-height:1.5}
-.product b{color:#b8860b;font-size:16px}
-.btn-small{background:#25D366;color:white;padding:8px 12px;border-radius:20px;text-decoration:none;font-size:13px;font-weight:bold;display:inline-block;margin-top:8px}
+/* Products - Pyari Gallery */
+.products-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:15px}
+.p-card{background:white;border-radius:18px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,0.10);border:1px solid #ffe082;position:relative}
+.p-card img{width:100%;height:165px;object-fit:cover;display:block}
+.p-tag{position:absolute;top:10px;left:10px;background:#ffc107;color:#111;font-size:11px;font-weight:bold;padding:5px 10px;border-radius:20px}
+.p-body{padding:12px}
+.p-body h3{margin:0 0 4px;font-size:15px;color:#111;line-height:1.3}
+.p-body p{margin:0 0 8px;color:#777;font-size:12.5px;line-height:1.4}
+.p-price{color:#b8860b;font-weight:bold;font-size:15px;margin-bottom:10px}
+.p-btn{display:flex;gap:6px}
+.p-btn a{flex:1;text-align:center;padding:9px 4px;border-radius:20px;text-decoration:none;font-size:12px;font-weight:bold}
+.btn-detail{background:#fff3b0;color:#111;border:1px solid #ffc107}
+.btn-order{background:#25D366;color:white}
 .price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:14px;border-radius:10px;margin:10px 0;font-weight:bold}
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:15px}
 .gallery-item{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.1)}
@@ -68,16 +74,19 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 
 <div class="section">
 <h2 style="color:#b8860b">🍯 Hamari Products</h2>
+<p style="margin-top:-8px;color:#777;font-size:13px">Khaalis Choti Makhi Beri Ka Shehad - Apna Pack Chunein</p>
 
-<div class="product"><img src="600.jpeg"><div><h3>Choti Makhi Beri Ka Shehad</h3><p>Chota pack, try karne ke liye best.</p><p><b>125 Gram - Rs 600</b></p><a class="btn-small" href="product-125.html">View Detail →</a></div></div>
+<div class="products-grid">
+<div class="p-card"><span class="p-tag">TRY PACK</span><img src="600.jpeg"><div class="p-body"><h3>Choti Makhi Beri Ka Shehad</h3><p>Chota pack, try karne ke liye best.</p><div class="p-price">125 Gram - Rs 600</div><div class="p-btn"><a class="btn-detail" href="product-125.html">View Detail</a><a class="btn-order" href="https://wa.me/923125851007?text=Mujhe 125 Gram Shehad chahiye - Rs 600">Order</a></div></div></div>
 
-<div class="product"><img src="1150.jpeg"><div><h3>Choti Makhi Beri Ka Shehad</h3><p>Rozana istemal ke liye perfect size.</p><p><b>250 Gram - Rs 1150</b></p><a class="btn-small" href="product-250.html">View Detail →</a></div></div>
+<div class="p-card"><span class="p-tag">POPULAR</span><img src="1150.jpeg"><div class="p-body"><h3>Choti Makhi Beri Ka Shehad</h3><p>Rozana istemal ke liye perfect size.</p><div class="p-price">250 Gram - Rs 1150</div><div class="p-btn"><a class="btn-detail" href="product-250.html">View Detail</a><a class="btn-order" href="https://wa.me/923125851007?text=Mujhe 250 Gram Shehad chahiye - Rs 1150">Order</a></div></div></div>
 
-<div class="product"><img src="2250.jpeg"><div><h3>Choti Makhi Beri Ka Shehad</h3><p>Poore mahine ke liye kafi.</p><p><b>500 Gram - Rs 2250</b></p><a class="btn-small" href="product-500.html">View Detail →</a></div></div>
+<div class="p-card"><span class="p-tag">BEST VALUE</span><img src="2250.jpeg"><div class="p-body"><h3>Choti Makhi Beri Ka Shehad</h3><p>Poore mahine ke liye kafi.</p><div class="p-price">500 Gram - Rs 2250</div><div class="p-btn"><a class="btn-detail" href="product-500.html">View Detail</a><a class="btn-order" href="https://wa.me/923125851007?text=Mujhe 500 Gram Shehad chahiye - Rs 2250">Order</a></div></div></div>
 
-<div class="product"><img src="4500.jpeg"><div><h3>Choti Makhi Beri Ka Shehad</h3><p>Family pack, sab se zyada bikne wala.</p><p><b>1 KG - Rs 4500</b></p><a class="btn-small" href="product-1000.html">View Detail →</a></div></div>
+<div class="p-card"><span class="p-tag">FAMILY PACK ⭐</span><img src="4500.jpeg"><div class="p-body"><h3>Choti Makhi Beri Ka Shehad</h3><p>Family pack, sab se zyada bikne wala.</p><div class="p-price">1 KG - Rs 4500</div><div class="p-btn"><a class="btn-detail" href="product-1000.html">View Detail</a><a class="btn-order" href="https://wa.me/923125851007?text=Mujhe 1 KG Shehad chahiye - Rs 4500">Order</a></div></div></div>
 
-<div class="product"><img src="9000.jpeg"><div><h3>Choti Makhi Beri Ka Shehad - Combo</h3><p>2 Bottles, 2 KG - Ek hi pack me, Best Value!</p><p><b>2 KG - Rs 9000 Only</b></p><a class="btn-small" href="product-2000.html">View Detail →</a></div></div>
+<div class="p-card" style="grid-column:span 2"><span class="p-tag">COMBO OFFER 🔥</span><img src="9000.jpeg" style="height:190px"><div class="p-body"><h3>Choti Makhi Beri Ka Shehad - Combo</h3><p>2 Bottles, 2 KG - Ek hi pack me, Best Value!</p><div class="p-price">2 KG - Rs 9000 Only</div><div class="p-btn"><a class="btn-detail" href="product-2000.html">View Detail</a><a class="btn-order" href="https://wa.me/923125851007?text=Mujhe 2 KG Combo Shehad chahiye - Rs 9000">Order</a></div></div></div>
+</div>
 
 <div class="card" id="prices"><h2>🍯 Honey Prices</h2>
 <div class="price-row"><span>125 Gram</span><span>Rs 600</span></div>
@@ -120,7 +129,6 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <a class="btn-whatsapp" href="https://wa.me/923125851007">💬 WhatsApp Par Order Karein - Payment on Delivery</a>
 <a class="btn-call" href="tel:03439796695">📞 Call Karein - 0343-9796695</a>
 
-<!-- ABOUT US - AB PAGE KE NECHE RIGHT SIDE PE -->
 <div class="about-wrap" style="margin-top:15px">
 <div class="about-box"><h2>🐝 About Us</h2><p>RK Pure Honey 100% khaalis Choti Makhi Beri Ka Shehad laata hai. Na cheeni, na milawat, na chemical.</p><p>✔ Khaalis Choti Makhi Beri Ka Shehad<br>✔ Natural & Fresh<br>✔ Sehat Ke Liye Behtareen<br>✔ All Pakistan Delivery<br>✔ <b>Payment on Delivery Available</b></p><p><a href="about.html" style="color:#b8860b;font-weight:bold">Poori Tafseel Parhein →</a></p></div>
 </div>
