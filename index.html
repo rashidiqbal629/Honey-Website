@@ -38,14 +38,14 @@ header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
 .shop-card .s-btn-green{background:#25D366;color:white;border-color:#25D366;margin-top:8px}
 @media(max-width:650px){.shop-grid{grid-template-columns:repeat(2,1fr)} .shop-card:last-child{grid-column:span 2} .shop-card img{height:200px}}
 .price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:14px;border-radius:10px;margin:10px 0;font-weight:bold}
-/* Gallery - Ab 3-3 Pic Ek Line Me */
+/* Gallery - Size Double, Pori Pic Show Hogi */
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:15px}
 .gallery-item{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.1)}
-.gallery-item img{width:100%;height:180px;object-fit:cover;display:block}
+.gallery-item img{width:100%;height:360px;object-fit:contain;display:block;background:#fff}
 .gallery-item div{padding:10px}
 .gallery-item h4{margin:0 0 4px;font-size:14px;color:#b8860b}
 .gallery-item p{margin:0;font-size:12px;color:#555;line-height:1.4}
-@media(max-width:650px){.gallery{grid-template-columns:repeat(2,1fr)} .gallery-item img{height:130px}}
+@media(max-width:650px){.gallery{grid-template-columns:repeat(2,1fr)} .gallery-item img{height:220px}}
 .review{border-bottom:1px solid #eee;padding:12px 0}
 .review:last-child{border-bottom:none}
 input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px;font-size:15px;font-family:Arial}
