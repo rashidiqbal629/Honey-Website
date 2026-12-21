@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rashidiqbal629.github.io/Honey-Website/sitemap.xml
