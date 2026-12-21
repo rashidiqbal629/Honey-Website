@@ -33,22 +33,22 @@ header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
 .shop-card .s-btn{display:block;border:1.5px solid #ccc;border-radius:10px;padding:12px;text-decoration:none;color:#111;font-weight:bold;font-size:13px;background:white}
 .shop-card .s-btn-green{background:#25D366;color:white;border-color:#25D366;margin-top:8px}
 @media(max-width:650px){.shop-grid{grid-template-columns:repeat(2,1fr)} .shop-card:last-child{grid-column:span 2} .shop-card img{height:200px}}
-.price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:12px 10px;border-radius:10px;margin:8px 0;font-weight:bold;font-size:13px}
-/* Gallery + Right Side - About / Prices / Contact Ek Hi Line Me */
-.gallery-layout{display:grid;grid-template-columns:2fr 1fr;gap:14px;align-items:start;margin-bottom:15px}
-.gallery-left{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:14px 10px;border-radius:10px;margin:10px 0;font-weight:bold;font-size:13px}
+.gallery-layout{display:grid;grid-template-columns:2fr 1fr;gap:14px;align-items:stretch;margin-bottom:15px}
+.gallery-left{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
 .gallery-item{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.1)}
 .gallery-item img{width:100%;height:360px;object-fit:contain;display:block;background:#fff}
 .gallery-item div{padding:10px}
 .gallery-item h4{margin:0 0 4px;font-size:14px;color:#b8860b}
 .gallery-item p{margin:0;font-size:12px;color:#555;line-height:1.4}
-.gallery-right{display:flex;flex-direction:column;gap:14px}
-.side-box{background:white;border-radius:15px;padding:18px;box-shadow:0 3px 10px rgba(0,0,0,0.1);border:1px solid #ffe082}
-.side-box h2{color:#b8860b;margin:0 0 10px;font-size:19px}
-.side-box p{font-size:13.5px;line-height:1.7;color:#333;margin:7px 0}
-.side-btn-small{background:#25D366;color:white;padding:11px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:13.5px;font-weight:bold}
-.side-btn-call{background:#111;color:white;padding:11px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:13.5px;margin-top:8px}
-@media(max-width:650px){.gallery-layout{grid-template-columns:1fr} .gallery-left{grid-template-columns:1fr 1fr} .gallery-item img{height:220px}}
+.gallery-right{display:flex;flex-direction:column;gap:14px;align-items:stretch}
+.side-box{background:white;border-radius:15px;padding:26px 18px;box-shadow:0 3px 10px rgba(0,0,0,0.1);border:1px solid #ffe082;flex:1;display:flex;flex-direction:column;justify-content:center}
+.side-box h2{color:#b8860b;margin:0 0 12px;font-size:19px}
+.side-box p{font-size:13.5px;line-height:1.9;color:#333;margin:8px 0}
+.side-btn-row{display:flex;gap:8px;margin-top:12px}
+.side-btn-small{flex:1;background:#25D366;color:white;padding:9px 4px;text-align:center;border-radius:20px;text-decoration:none;font-size:12px;font-weight:bold}
+.side-btn-call{flex:1;background:#111;color:white;padding:9px 4px;text-align:center;border-radius:20px;text-decoration:none;font-size:12px}
+@media(max-width:650px){.gallery-layout{grid-template-columns:1fr} .gallery-left{grid-template-columns:1fr 1fr} .gallery-item img{height:220px} .side-box{padding:18px}}
 .review{border-bottom:1px solid #eee;padding:12px 0}
 .review:last-child{border-bottom:none}
 input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px;font-size:15px;font-family:Arial}
@@ -119,8 +119,7 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <p><b>📍 Location:</b> Attock, Punjab, Pakistan</p>
 <p><b>⏰ Timing:</b> Subah 9 - Raat 10</p>
 <p><b>Payment:</b> Payment on Delivery</p>
-<a class="side-btn-small" href="https://wa.me/923125851007">💬 WhatsApp Par Order Karein</a>
-<a class="side-btn-call" href="tel:03439796695">📞 Call Karein</a></div>
+<div class="side-btn-row"><a class="side-btn-small" href="https://wa.me/923125851007">💬 WhatsApp</a><a class="side-btn-call" href="tel:03439796695">📞 Call Karein</a></div></div>
 </div>
 </div>
 
