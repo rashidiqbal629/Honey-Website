@@ -7,18 +7,29 @@
 <style>
 *{box-sizing:border-box}
 body{font-family:Arial;margin:0;background:#fff8e1;color:#333}
-header{background:#1a1a1a;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-header b{color:#ffc107;font-size:20px}
-header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
-.hero{position:relative;padding:0;text-align:left;background:white}
-.hero img{width:100%;display:block;margin:0}
-.hero-text{position:absolute;left:12px;bottom:18px;right:12px;text-align:left;background:transparent;padding:0}
-.hero-text h1{font-size:28px;margin:8px 0;color:#111;text-align:left;line-height:1.5}
-.hero-text p{color:#333;text-align:left;margin:8px 0}
-.stars-line{font-weight:bold;color:#111;margin-top:8px;text-align:left}
-.badge{background:#fff3b0;display:inline-block;padding:7px 12px;border-radius:20px;font-weight:bold;font-size:12px;border:1px solid #ffc107}
-.pill{background:#fff3b0;display:inline-block;padding:7px 12px;border-radius:20px;font-weight:bold;color:#111;border:1px solid #ffc107;line-height:1.4}
-.pill-title{background:#fff3b0;display:inline-block;padding:8px 14px;border-radius:20px;font-weight:bold;color:#111;border:1px solid #ffc107;font-size:28px;line-height:1.3}
+/* HEADER - Bilkul Is Shape Me */
+header{background:white;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;border-bottom:1px solid #eee}
+.logo{text-decoration:none;line-height:1;display:block}
+.logo b{color:#111;font-size:26px;font-weight:900;letter-spacing:1px;display:block}
+.logo span{font-size:11px;color:#111;letter-spacing:7px;font-weight:400;display:block;margin-top:2px}
+.header-nav{display:flex;gap:38px;align-items:center}
+.header-nav a{color:#111;text-decoration:none;font-size:14px;font-weight:500}
+.header-nav a.active{font-weight:700}
+@media(max-width:700px){header{padding:12px 14px} .logo b{font-size:20px} .logo span{letter-spacing:4px;font-size:9px} .header-nav{gap:14px} .header-nav a{font-size:12px}}
+.hero{position:relative;width:100%;height:420px;overflow:hidden;background:#2b0a00}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-overlay{position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(90deg,rgba(0,0,0,0.65) 0%,rgba(0,0,0,0.25) 55%,rgba(0,0,0,0.05) 100%)}
+.hero-text{position:absolute;left:20px;top:50%;transform:translateY(-50%);right:20px;max-width:420px;text-align:left}
+.hero-text h1{font-size:38px;line-height:1.15;margin:0 0 12px;color:white;font-weight:900;text-align:left}
+.hero-text p{color:#eee;font-size:13px;line-height:1.6;margin:0 0 18px;text-align:left}
+.hero-btn{display:inline-block;background:white;color:#111;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:13px}
+.hero-mini{position:absolute;right:14px;bottom:14px;background:white;border-radius:10px;padding:8px;display:flex;gap:8px;align-items:center;box-shadow:0 5px 15px rgba(0,0,0,0.3);max-width:260px}
+.hero-mini img{width:55px;height:55px;object-fit:cover;border-radius:8px}
+.hero-mini b{font-size:11px;color:#111;display:block;line-height:1.3}
+.hero-mini span{font-size:11px;color:#b8860b;font-weight:bold}
+.hero-trusted{background:white;padding:12px 14px;display:flex;align-items:center;gap:12px;font-size:11px;color:#555;border-bottom:1px solid #eee}
+.hero-trusted b{color:#111}
+@media(max-width:650px){.hero{height:360px} .hero-text h1{font-size:30px} .hero-mini{display:none}}
 .section{padding:20px 12px;max-width:100%;margin:auto}
 .card{background:white;padding:18px;border-radius:15px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin-bottom:15px}
 .card h2{color:#b8860b;margin-top:0}
@@ -63,19 +74,29 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 </head>
 <body>
 
-<header><b>🍯 RK Pure Honey</b><div><a href="#home">Home</a><a href="#prices">Prices</a><a href="about.html">About Us</a><a href="#contact">Contact</a></div></header>
+<header>
+<a class="logo" href="#home"><b>RK PURE HONEY</b><span>PURE • NATURAL • ORGANIC</span></a>
+<nav class="header-nav">
+<a href="#prices">Product</a>
+<a href="#gallery">Activities</a>
+<a href="#reviews">News</a>
+<a href="about.html">About Us</a>
+</nav>
+</header>
 
 <div class="hero" id="home">
 <img src="timeline.jpeg">
+<div class="hero-overlay"></div>
 <div class="hero-text">
-<div><span class="badge">✦ 100% PURE • CHOTI MAKHI BERI KA SHEHAD ✦</span></div>
-<h1><span class="pill-title">Choti Makhi Beri Ka<br>Khaalis Shehad</span></h1>
-<p><span class="pill">Seedha Makhi Ke Chhattay Se, Aap Ke Ghar Tak</span></p>
-<div class="stars-line"><span class="pill">⭐⭐⭐⭐⭐ 2000+ Khush Customers</span></div>
+<h1>Experience Pure<br>Taste of Natural<br>Honey</h1>
+<p>Choti Makhi Beri Ka Khaalis Shehad - Seedha Makhi Ke Chhattay Se, Aap Ke Ghar Tak. 100% Pure, No Milawat.</p>
+<a class="hero-btn" href="#prices">Explore Now →</a>
 </div>
+<div class="hero-mini"><img src="600.jpeg"><div><b>Original Pure Honey - Choti Makhi Beri Ka</b><span>Rs 600 - Rs 9000</span></div></div>
 </div>
+<div class="hero-trusted"><b>⭐ Trusted By Honey Teams</b><span>• 2000+ Customers Trust Our Pure Honey</span><span style="margin-left:auto">⭐⭐⭐⭐⭐ 4.9 / 5</span></div>
 
-<div class="shop-section">
+<div class="shop-section" id="product">
 <h2>OUR PRODUCT</h2>
 <h3>ONLINE SHOP</h3>
 <div class="shop-grid">
@@ -87,7 +108,7 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 </div>
 </div>
 
-<div class="section">
+<div class="section" id="gallery">
 <h2 style="color:#b8860b">📸 Hamara Shehad - Gallery</h2>
 <p style="margin-top:-10px;color:#555;font-size:14px">Chhattay se lekar bottle tak, sab kuch khaalis aur natural.</p>
 
@@ -123,7 +144,7 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 </div>
 </div>
 
-<div class="card"><h2>⭐ Customer Reviews</h2><p style="color:green;font-weight:bold">⭐ 4.9 / 5 - 120+ Khush Customers</p>
+<div class="card" id="reviews"><h2>⭐ Customer Reviews</h2><p style="color:green;font-weight:bold">⭐ 4.9 / 5 - 120+ Khush Customers</p>
 <div class="review"><b>Amjad - Abu Dhabi</b> ⭐⭐⭐⭐⭐<br><small>Abhi abhi</small><p>RK Pure Honey is the Name of Quality</p></div>
 <div class="review"><b>Ahmed Khan - Attock</b> ⭐⭐⭐⭐⭐<p>Bhai bilkul khaalis shehad hai, pehli baar itna acha shehad mila.</p></div>
 <div class="review"><b>Muhammad Bilal - Karak</b> ⭐⭐⭐⭐⭐<p>Order kiya tha, 2 din me pohanch gaya. Taste bilkul asli wala hai.</p></div>
