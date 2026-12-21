@@ -22,10 +22,6 @@ header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
 .section{padding:20px 12px;max-width:100%;margin:auto}
 .card{background:white;padding:18px;border-radius:15px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin-bottom:15px}
 .card h2{color:#b8860b;margin-top:0}
-.about-wrap{display:flex;justify-content:flex-end}
-.about-box{width:48%;min-width:280px;background:white;padding:16px;border-radius:15px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin-bottom:15px;border:1px solid #ffe082}
-.about-box h2{color:#b8860b;margin-top:0;font-size:18px}
-.about-box p{font-size:14px;line-height:1.6;color:#333}
 .shop-section{background:linear-gradient(180deg,#e65100,#ff6d00,#ff9800,#ffc107);padding:40px 14px 45px;text-align:center;margin:0 0 15px}
 .shop-section h2{color:white;font-size:23px;margin:0;font-weight:bold;letter-spacing:1px}
 .shop-section h3{color:#111;font-size:26px;margin:4px 0 25px;font-weight:bold}
@@ -38,14 +34,18 @@ header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
 .shop-card .s-btn-green{background:#25D366;color:white;border-color:#25D366;margin-top:8px}
 @media(max-width:650px){.shop-grid{grid-template-columns:repeat(2,1fr)} .shop-card:last-child{grid-column:span 2} .shop-card img{height:200px}}
 .price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:14px;border-radius:10px;margin:10px 0;font-weight:bold}
+/* Gallery - 3-3, About Us Right Side 2 Pic Wali Jaga Pe */
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:15px}
 .gallery-item{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.1)}
 .gallery-item img{width:100%;height:360px;object-fit:contain;display:block;background:#fff}
 .gallery-item div{padding:10px}
 .gallery-item h4{margin:0 0 4px;font-size:14px;color:#b8860b}
 .gallery-item p{margin:0;font-size:12px;color:#555;line-height:1.4}
+.gallery-about{grid-column:3;grid-row:1 / span 2;background:white;border-radius:15px;padding:18px;box-shadow:0 3px 10px rgba(0,0,0,0.1);border:1px solid #ffe082;display:flex;flex-direction:column;justify-content:center}
+.gallery-about h2{color:#b8860b;margin-top:0;font-size:20px}
+.gallery-about p{font-size:14px;line-height:1.7;color:#333}
 .gallery-empty{background:transparent;box-shadow:none;border:2px dashed #e0e0e0;border-radius:15px;min-height:360px}
-@media(max-width:650px){.gallery{grid-template-columns:repeat(2,1fr)} .gallery-item img{height:220px} .gallery-empty{min-height:220px}}
+@media(max-width:650px){.gallery{grid-template-columns:repeat(2,1fr)} .gallery-item img{height:220px} .gallery-about{grid-column:span 2;grid-row:auto} .gallery-empty{min-height:220px}}
 .review{border-bottom:1px solid #eee;padding:12px 0}
 .review:last-child{border-bottom:none}
 input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px;font-size:15px;font-family:Arial}
@@ -91,11 +91,11 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <div class="gallery">
 <div class="gallery-item"><img src="images (1).jpg"><div><h4>🐝 Khaalis Chhatta</h4><p>Seedha Beri ke darakht se utara hua khaalis chhatta.</p></div></div>
 <div class="gallery-item"><img src="images (2).jpg"><div><h4>🍯 Fresh Shehad</h4><p>Taaza nikala hua shehad, bina kisi milawat ke.</p></div></div>
-<div class="gallery-empty"></div>
+<!-- ABOUT US - AB UPAR 2 PIC WALI JAGA PE -->
+<div class="gallery-about"><h2>🐝 About Us</h2><p>RK Pure Honey 100% khaalis Choti Makhi Beri Ka Shehad laata hai. Na cheeni, na milawat, na chemical.</p><p>✔ Khaalis Choti Makhi Beri Ka Shehad<br>✔ Natural & Fresh<br>✔ Sehat Ke Liye Behtareen<br>✔ All Pakistan Delivery<br>✔ <b>Payment on Delivery Available</b></p><p><a href="about.html" style="color:#b8860b;font-weight:bold">Poori Tafseel Parhein →</a></p></div>
 <div class="gallery-item"><img src="images (4).jpg"><div><h4>🏺 Packing</h4><p>Saaf suthri packing, har bottle me 100% khaalis shehad.</p></div></div>
 <div class="gallery-item"><img src="images.jpg"><div><h4>📦 Delivery Ke Liye Tayyar</h4><p>Order ke baad foran packing, puray Pakistan me delivery.</p></div></div>
-<div class="gallery-empty"></div>
-<!-- NEECHE WALI LINE ME LE AAYE -->
+<!-- NEECHE WALI LINE -->
 <div class="gallery-item"><img src="images (3).jpg"><div><h4>🌿 Beri Ka Shehad</h4><p>Choti Makhi Beri ka asli shehad, gaadha aur meetha.</p></div></div>
 <div class="gallery-item"><img src="timeline.jpeg"><div><h4>❤️ Khush Customers</h4><p>2000+ khush customers jo dobara order karte hain.</p></div></div>
 <div class="gallery-empty"></div>
@@ -129,10 +129,6 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 </div>
 <a class="btn-whatsapp" href="https://wa.me/923125851007">💬 WhatsApp Par Order Karein - Payment on Delivery</a>
 <a class="btn-call" href="tel:03439796695">📞 Call Karein - 0343-9796695</a>
-
-<div class="about-wrap" style="margin-top:15px">
-<div class="about-box"><h2>🐝 About Us</h2><p>RK Pure Honey 100% khaalis Choti Makhi Beri Ka Shehad laata hai. Na cheeni, na milawat, na chemical.</p><p>✔ Khaalis Choti Makhi Beri Ka Shehad<br>✔ Natural & Fresh<br>✔ Sehat Ke Liye Behtareen<br>✔ All Pakistan Delivery<br>✔ <b>Payment on Delivery Available</b></p><p><a href="about.html" style="color:#b8860b;font-weight:bold">Poori Tafseel Parhein →</a></p></div>
-</div>
 
 </div>
 
