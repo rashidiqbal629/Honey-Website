@@ -38,14 +38,14 @@ header a{color:white;margin:0 7px;text-decoration:none;font-size:14px}
 .shop-card .s-btn-green{background:#25D366;color:white;border-color:#25D366;margin-top:8px}
 @media(max-width:650px){.shop-grid{grid-template-columns:repeat(2,1fr)} .shop-card:last-child{grid-column:span 2} .shop-card img{height:200px}}
 .price-row{display:flex;justify-content:space-between;background:#fff3b0;padding:14px;border-radius:10px;margin:10px 0;font-weight:bold}
-/* Gallery - Size Double, Pori Pic Show Hogi */
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:15px}
 .gallery-item{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.1)}
 .gallery-item img{width:100%;height:360px;object-fit:contain;display:block;background:#fff}
 .gallery-item div{padding:10px}
 .gallery-item h4{margin:0 0 4px;font-size:14px;color:#b8860b}
 .gallery-item p{margin:0;font-size:12px;color:#555;line-height:1.4}
-@media(max-width:650px){.gallery{grid-template-columns:repeat(2,1fr)} .gallery-item img{height:220px}}
+.gallery-empty{background:transparent;box-shadow:none;border:2px dashed #e0e0e0;border-radius:15px;min-height:360px}
+@media(max-width:650px){.gallery{grid-template-columns:repeat(2,1fr)} .gallery-item img{height:220px} .gallery-empty{min-height:220px}}
 .review{border-bottom:1px solid #eee;padding:12px 0}
 .review:last-child{border-bottom:none}
 input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px;font-size:15px;font-family:Arial}
@@ -91,10 +91,14 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <div class="gallery">
 <div class="gallery-item"><img src="images (1).jpg"><div><h4>🐝 Khaalis Chhatta</h4><p>Seedha Beri ke darakht se utara hua khaalis chhatta.</p></div></div>
 <div class="gallery-item"><img src="images (2).jpg"><div><h4>🍯 Fresh Shehad</h4><p>Taaza nikala hua shehad, bina kisi milawat ke.</p></div></div>
-<div class="gallery-item"><img src="images (3).jpg"><div><h4>🌿 Beri Ka Shehad</h4><p>Choti Makhi Beri ka asli shehad, gaadha aur meetha.</p></div></div>
+<div class="gallery-empty"></div>
 <div class="gallery-item"><img src="images (4).jpg"><div><h4>🏺 Packing</h4><p>Saaf suthri packing, har bottle me 100% khaalis shehad.</p></div></div>
 <div class="gallery-item"><img src="images.jpg"><div><h4>📦 Delivery Ke Liye Tayyar</h4><p>Order ke baad foran packing, puray Pakistan me delivery.</p></div></div>
+<div class="gallery-empty"></div>
+<!-- NEECHE WALI LINE ME LE AAYE -->
+<div class="gallery-item"><img src="images (3).jpg"><div><h4>🌿 Beri Ka Shehad</h4><p>Choti Makhi Beri ka asli shehad, gaadha aur meetha.</p></div></div>
 <div class="gallery-item"><img src="timeline.jpeg"><div><h4>❤️ Khush Customers</h4><p>2000+ khush customers jo dobara order karte hain.</p></div></div>
+<div class="gallery-empty"></div>
 </div>
 
 <div class="card" id="prices"><h2>🍯 Honey Prices</h2>
