@@ -164,5 +164,65 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <a href="https://wa.me/923125851007?text=Assalam-o-Alaikum%20Bhai!%20Mujhe%20RK%20Pure%20Honey%20chahiye" target="_blank" style="position:fixed; bottom:20px; right:20px; background:#25D366; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; z-index:999; box-shadow:0 4px 10px rgba(0,0,0,0.3);">
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" style="width:35px; height:35px;">
 </a>
+<!-- NO.2 - FREE AI BUTTON - RK PURE HONEY -->
+<style>
+#ai-btn{position:fixed;bottom:90px;right:20px;background:#111;color:white;padding:13px 16px;border-radius:50px;z-index:1000;cursor:pointer;font-weight:bold;font-size:14px;box-shadow:0 4px 12px rgba(0,0,0,0.3);border:2px solid #ffc107}
+#ai-box{display:none;position:fixed;bottom:155px;right:20px;width:320px;max-width:90vw;background:white;border-radius:15px;box-shadow:0 8px 25px rgba(0,0,0,0.3);z-index:1000;overflow:hidden;border:1px solid #eee}
+#ai-head{background:#111;color:white;padding:12px 14px;display:flex;justify-content:space-between;align-items:center}
+#ai-head b{font-size:14px}
+#ai-head span{font-size:11px;color:#ffc107}
+#ai-close{cursor:pointer;font-size:18px}
+#ai-msgs{height:280px;overflow-y:auto;padding:12px;background:#fff8e1}
+.ai-msg{padding:9px 11px;border-radius:12px;margin-bottom:8px;font-size:13px;line-height:1.5;max-width:90%}
+.ai-bot{background:white;border:1px solid #ffe082}
+.ai-user{background:#25D366;color:white;margin-left:auto;text-align:right}
+#ai-quick{display:flex;flex-wrap:wrap;gap:6px;padding:8px;background:white;border-top:1px solid #eee}
+#ai-quick button{background:#fff3b0;border:1px solid #ffc107;padding:6px 9px;border-radius:20px;font-size:11px;cursor:pointer;font-weight:bold}
+#ai-input-row{display:flex;padding:8px;background:white;border-top:1px solid #eee}
+#ai-input{flex:1;padding:10px;border:1px solid #ddd;border-radius:20px;outline:none;font-size:13px}
+#ai-send{background:#25D366;color:white;border:none;padding:10px 14px;border-radius:20px;margin-left:6px;cursor:pointer;font-weight:bold}
+</style>
+
+<div id="ai-btn" onclick="document.getElementById('ai-box').style.display='block';document.getElementById('ai-btn').style.display='none'">🤖 AI se Puchein</div>
+
+<div id="ai-box">
+<div id="ai-head"><div><b>🤖 RK AI Assistant</b><br><span>● Online - Foran Jawab</span></div><div id="ai-close" onclick="document.getElementById('ai-box').style.display='none';document.getElementById('ai-btn').style.display='block'">✖</div></div>
+<div id="ai-msgs"><div class="ai-msg ai-bot">Assalam-o-Alaikum! 👋<br>Main RK Pure Honey ka AI hoon.<br>Aap shehad ke bare me kuch bhi puchein, me foran jawab dunga.<br><br>Neeche wale button par click karein ya likh kar bhejein.</div></div>
+<div id="ai-quick">
+<button onclick="askAI('Shehad asli hai?')">Asli hai?</button>
+<button onclick="askAI('Price kya hai?')">Price?</button>
+<button onclick="askAI('Delivery kitne din me?')">Delivery?</button>
+<button onclick="askAI('Karak ka hai ya Attock ka?')">Karak ya Attock?</button>
+<button onclick="askAI('Chakh kar wapas ho jayega?')">Chakh kar wapas?</button>
+</div>
+<div id="ai-input-row"><input id="ai-input" placeholder="Yahan likhein..."><button id="ai-send" onclick="sendAI()">Bhejein</button></div>
+</div>
+
+<script>
+function askAI(t){document.getElementById('ai-input').value=t;sendAI();}
+function sendAI(){
+var inp=document.getElementById('ai-input');
+var txt=inp.value.trim(); if(!txt) return;
+var box=document.getElementById('ai-msgs');
+box.innerHTML+='<div class="ai-msg ai-user">'+txt+'</div>';
+var q=txt.toLowerCase();
+var ans="";
+if(q.includes("asli")||q.includes("khaalis")||q.includes("original")) ans="Ji bhai 100% asli hai. 💯<br>Na cheeni, na milawat, na chemical. Karak ke Beri ka Choti Makhi ka shehad hai. Chakh kar wapas ki guarantee hai.";
+else if(q.includes("price")||q.includes("qeemat")||q.includes("kitne")&&q.includes("ka")) ans="🍯 Prices ye hain:<br>125 Gram - Rs 600<br>250 Gram - Rs 1150<br>500 Gram - Rs 2250<br>1 KG - Rs 4500<br>2 KG - Rs 9000<br><br>Order ke liye WhatsApp karein: 0312-5851007";
+else if(q.includes("delivery")||q.includes("pohanch")) ans="🚚 Delivery 2 se 3 din me puray Pakistan me ho jati hai.<br>Payment on Delivery hai - pehle shehad dekhein, phir paise dein.";
+else if(q.includes("karak")||q.includes("attock")||q.includes("kahan")) ans="Ye shehad Karak ke Beri ke darakhton se aata hai. 🐝<br>Attock, Kohat aur Karak ke pahari ilaqon se chhatte utare jate hain. Sab se khaas Karak Beri wala hai.";
+else if(q.includes("chakh")||q.includes("wapas")||q.includes("pasand")) ans="✅ Ji bilkul!<br>Pasand na aaye to chakh kar wapas!<br>Shehad khol kar chakh lein, agar khaalis na lage to wapas kar dein. Paise wapas, koi sawal nahi.";
+else if(q.includes("darakht")||q.includes("ber")) ans="Ye Beri ke darakht ka shehad hai. 🌿<br>Choti Makhi Beri ke phoolon se ras chusti hai, is liye ye sab se gaadha aur meetha hota hai.";
+else if(q.includes("fayda")||q.includes("fayde")) ans="🍯 Fayde:<br>✔ Subah neem garam pani me 1 chamach - taqat ke liye<br>✔ Bachon ko doodh me - dimagh mazboot<br>✔ Gale / khansi me - adrak chai me<br>✔ Rozana 1 chamach kafi hai.";
+else if(q.includes("order")||q.includes("mangwana")||q.includes("lena")) ans="Order karna bohat aasan hai. 👍<br>WhatsApp karein: 0312-5851007<br>Ya Call karein: 0343-9796695<br>Apna naam, ilaqa aur kitna shehad chahiye, ye bhej dein.";
+else if(q.includes("payment")||q.includes("paisa")||q.includes("cash")) ans="💵 Payment on Delivery hai.<br>Pehle shehad aap ke haath me aayega, phir aap paisa dein ge. Advance ki zaroorat nahi.";
+else if(q.includes("salam")||q.includes("assalam")) ans="Walaikum Assalam bhai! ❤️<br>Bataein, kaunsa shehad chahiye? Karak Beri wala?";
+else ans="Bhai, aap ka sawal samajh aa gaya. 😊<br>Hamara shehad 100% khaalis Karak Beri ka Choti Makhi ka hai. Price 125 Gram Rs 600 se shuru hai. Delivery 2-3 din me, Payment on Delivery.<br><br>Detail ke liye WhatsApp karein: 0312-5851007";
+box.innerHTML+='<div class="ai-msg ai-bot">'+ans+'</div>';
+inp.value=""; box.scrollTop=box.scrollHeight;
+}
+document.getElementById('ai-input').addEventListener('keypress',function(e){if(e.key==='Enter') sendAI();});
+</script>
+<!-- NO.2 KHATAM -->
 </body>
 </html>
