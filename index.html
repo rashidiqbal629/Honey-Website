@@ -61,6 +61,12 @@ header{background:white;padding:14px 22px;display:flex;justify-content:space-bet
 @media(max-width:650px){.gallery-layout{grid-template-columns:1fr} .gallery-left{grid-template-columns:1fr 1fr} .gallery-item img{height:220px} .side-box{padding:18px}}
 .review{border-bottom:1px solid #eee;padding:12px 0}
 .review:last-child{border-bottom:none}
+/* NO.3 - SIMPLE COMMENT SECTION */
+.comment-box{border:1px solid #ffe082;background:#fff8e1;padding:12px;border-radius:12px;margin-top:14px}
+.comment-item{background:white;padding:11px;border-radius:10px;margin-bottom:8px;border:1px solid #eee}
+.comment-item b{color:#111;font-size:13px}
+.comment-item p{margin:4px 0 0;font-size:13px;line-height:1.5}
+.btn-comment{background:#111;color:white;padding:13px;display:block;text-align:center;border-radius:10px;font-weight:bold;cursor:pointer;border:none;width:100%;font-size:14px}
 input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px;font-size:15px;font-family:Arial}
 .btn-review{background:#ffc107;color:#111;padding:14px;display:block;text-align:center;border-radius:10px;text-decoration:none;font-weight:bold}
 .btn-whatsapp{background:#25D366;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:18px;font-weight:bold;margin-bottom:10px}
@@ -148,7 +154,27 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <div class="review"><b>Ahmed Khan - Attock</b> ⭐⭐⭐⭐⭐<p>Bhai bilkul khaalis shehad hai, pehli baar itna acha shehad mila.</p></div>
 <div class="review"><b>Muhammad Bilal - Karak</b> ⭐⭐⭐⭐⭐<p>Order kiya tha, 2 din me pohanch gaya. Taste bilkul asli wala hai.</p></div>
 <div class="review"><b>Usman Ghani - Peshawar</b> ⭐⭐⭐⭐⭐<p>Maine 1 KG mangwaya tha, ab dobara 2 KG ka order diya hai.</p></div>
-<h3>✍️ Apna Review Likhein</h3>
+
+<!-- NO.3 - SIMPLE COMMENT SECTION -->
+<div class="comment-box">
+<h3 style="margin:0 0 10px">💬 Yahan Comment Karein - Sab Ko Nazar Aayega</h3>
+<div id="comment-list">
+<div class="comment-item"><b>Ahmed - Attock ⭐⭐⭐⭐⭐</b><p>Bhai bilkul khaalis shehad hai, pehli baar itna acha shehad mila.</p></div>
+<div class="comment-item"><b>Bilal - Karak ⭐⭐⭐⭐⭐</b><p>Order 2 din me pohanch gaya, taste bilkul asli wala hai.</p></div>
+</div>
+<input type="text" id="cm-name" placeholder="Apna Naam Likhein - Sirf Naam Show Hoga">
+<textarea id="cm-text" rows="2" placeholder="Shehad kaisa laga? Yahan likhein..."></textarea>
+<button class="btn-comment" onclick="postComment()">💬 Comment Post Karein</button>
+<p style="font-size:11px;color:#888;text-align:center;margin:8px 0 0">Sirf aap ka naam show hoga, number ya email nahi.</p>
+</div>
+<script>
+function loadComments(){try{var c=JSON.parse(localStorage.getItem('rk_comments')||'[]');var list=document.getElementById('comment-list');c.forEach(function(x){var d=document.createElement('div');d.className='comment-item';d.innerHTML='<b>'+x.n+' ⭐⭐⭐⭐⭐</b><p>'+x.t+'</p>';list.appendChild(d);});}catch(e){}}
+function postComment(){var n=document.getElementById('cm-name').value.trim();var t=document.getElementById('cm-text').value.trim();if(!n||!t){alert('Bhai pehle naam aur comment likhein');return;}var c=[];try{c=JSON.parse(localStorage.getItem('rk_comments')||'[]');}catch(e){}c.push({n:n,t:t});localStorage.setItem('rk_comments',JSON.stringify(c));var list=document.getElementById('comment-list');var d=document.createElement('div');d.className='comment-item';d.innerHTML='<b>'+n+' ⭐⭐⭐⭐⭐</b><p>'+t+'</p>';list.appendChild(d);document.getElementById('cm-name').value='';document.getElementById('cm-text').value='';alert('Shukriya! Aap ka comment post ho gaya.');}
+loadComments();
+</script>
+<!-- NO.3 KHATAM -->
+
+<h3 style="margin-top:16px">✍️ Apna Review WhatsApp Par Bhi Bhejein</h3>
 <input type="text" id="cname" placeholder="Apna Naam Likhein">
 <textarea id="cmsg" rows="3" placeholder="Shehad kaisa laga?"></textarea>
 <a class="btn-review" href="#" onclick="var n=document.getElementById('cname').value;var m=document.getElementById('cmsg').value;window.open('https://wa.me/923125851007?text='+encodeURIComponent('Assalam-o-Alaikum! Mera Review:\nNaam: '+n+'\nReview: '+m));return false;">💬 WhatsApp Par Review Bhejein</a></div>
@@ -165,7 +191,7 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" style="width:35px; height:35px;">
 </a>
 
-<!-- NO.2 - AI MAKKI BUTTON - WHATSAPP KE LEFT SIDE -->
+<!-- NO.2 - AI MAKKI BUTTON -->
 <style>
 #ai-btn{position:fixed;bottom:20px;right:95px;background:#111;color:white;padding:16px 14px;border-radius:50px;z-index:1000;cursor:pointer;font-weight:bold;font-size:13px;box-shadow:0 4px 12px rgba(0,0,0,0.3);border:2px solid #ffc107;white-space:nowrap}
 #ai-box{display:none;position:fixed;bottom:90px;right:20px;width:320px;max-width:90vw;background:white;border-radius:15px;box-shadow:0 8px 25px rgba(0,0,0,0.3);z-index:1000;overflow:hidden;border:1px solid #eee}
