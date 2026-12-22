@@ -82,9 +82,11 @@ input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;
 .btn-call{background:#111;color:white;padding:16px;display:block;text-align:center;border-radius:50px;text-decoration:none;font-size:17px}
 footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 footer a{color:#ffc107;text-decoration:none;font-weight:bold}
-.video-dock{position:fixed;right:18px;bottom:95px;width:155px;z-index:999;background:#111;border-radius:14px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,0.45);border:2px solid #ffc107;padding:5px}
-.video-dock video{width:100%;display:block;border-radius:10px;margin-bottom:5px}
-.video-dock p{margin:0;background:#ffc107;color:#111;font-size:11px;font-weight:bold;text-align:center;padding:4px;border-radius:0 0 8px 8px}
+.video-section{background:white;border-radius:15px;padding:14px;box-shadow:0 3px 10px rgba(0,0,0,0.1);margin:-5px 12px 15px;border:2px solid #ffc107;text-align:left}
+.video-section h3{margin:0 0 10px;color:#b8860b;font-size:16px}
+.video-box{width:155px;background:#111;border-radius:14px;overflow:hidden;border:2px solid #ffc107;padding:5px}
+.video-box video{width:100%;display:block;border-radius:10px;margin-bottom:5px}
+.video-box p{margin:0;background:#ffc107;color:#111;font-size:11px;font-weight:bold;text-align:center;padding:4px;border-radius:0 0 8px 8px}
 </style>
 </head>
 <body>
@@ -172,6 +174,15 @@ footer a{color:#ffc107;text-decoration:none;font-weight:bold}
 </div>
 </div>
 </div>
+</div>
+<div class="video-section">
+<h3>🎥 Hamara Shehad - Live Video</h3>
+<div class="video-box">
+<video src="111.mp4" autoplay muted loop playsinline controls></video>
+<p>100% Original</p>
+</div>
+</div>
+<div class="section">
 <div class="card" id="reviews"><h2>⭐ Customer Reviews</h2><p style="color:green;font-weight:bold">⭐ 4.9 / 5 - 120+ Khush Customers</p>
 <div class="review"><b>Amjad - Abu Dhabi</b> ⭐⭐⭐⭐⭐<br><small>Abhi abhi</small><p>RK Pure Honey is the Name of Quality</p></div>
 <div class="review"><b>Ahmed Khan - Attock</b> ⭐⭐⭐⭐⭐<p>Bhai bilkul khaalis shehad hai, pehli baar itna acha shehad mila.</p></div>
@@ -199,10 +210,6 @@ loadComments();
 <input type="text" id="cname" placeholder="Apna Naam Likhein">
 <textarea id="cmsg" rows="3" placeholder="Shehad kaisa laga?"></textarea>
 <a class="btn-review" href="#" onclick="var n=document.getElementById('cname').value;var m=document.getElementById('cmsg').value;window.open('https://wa.me/923125851007?text='+encodeURIComponent('Assalam-o-Alaikum! Mera Review:\nNaam: '+n+'\nReview: '+m));return false;">💬 WhatsApp Par Review Bhejein</a></div>
-</div>
-<div class="video-dock">
-<video src="111.mp4" autoplay muted loop playsinline></video>
-<p>100% Original</p>
 </div>
 <footer>© 2026 RK Pure Honey - Attock<br>Made with ❤️ in Pakistan<br><br><a href="https://www.facebook.com/islamicworld786007" target="_blank">📘 Facebook Par Follow Karein - RK Pure Honey</a></footer>
 <a href="https://wa.me/923125851007?text=Assalam-o-Alaikum%20Bhai!%20Mujhe%20RK%20Pure%20Honey%20chahiye" target="_blank" style="position:fixed; bottom:20px; right:20px; background:#25D366; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; z-index:999; box-shadow:0 4px 10px rgba(0,0,0,0.3);">
